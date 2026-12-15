@@ -47,12 +47,12 @@ Screenshots are stored in `Screenshots/`.
 
 | File | Evidence |
 |---|---|
-| [01-kali-nmap-scan.png](Project-1-SOC-Monitoring/Screenshots/01-kali-nmap-scan.png) | Nmap scan command and results |
-| [02-wireshark-syn-packets.png](Project-1-SOC-Monitoring/Screenshots/02-wireshark-syn-packets.png) | TCP SYN probes captured in Wireshark |
-| [03-sysmon-event-id-1.png](Project-1-SOC-Monitoring/Screenshots/03-sysmon-event-id-1.png) | Sysmon process creation telemetry |
-| [04-sysmon-event-id-3.png](Project-1-SOC-Monitoring/Screenshots/04-sysmon-event-id-3.png) | Sysmon network connection telemetry |
-| [05-splunk-log-ingestion.png](Project-1-SOC-Monitoring/Screenshots/05-splunk-log-ingestion.png) | `index=main` returning Windows events |
-| [06-splunk-sourcetypes.png](Project-1-SOC-Monitoring/Screenshots/06-splunk-sourcetypes.png) | SPL statistics by sourcetype |
+| [01-kali-nmap-scan.png](Screenshots/01-kali-nmap-scan.png) | Nmap scan command and results |
+| [02-wireshark-syn-packets.png](Screenshots/02-wireshark-syn-packets.png) | TCP SYN probes captured in Wireshark |
+| [03-sysmon-event-id-1.png](Screenshots/03-sysmon-event-id-1.png) | Sysmon process creation telemetry |
+| [04-sysmon-event-id-3.png](Screenshots/04-sysmon-event-id-3.png) | Sysmon network connection telemetry |
+| [05-splunk-log-ingestion.png](Screenshots/05-splunk-log-ingestion.png) | `index=main` returning Windows events |
+| [06-splunk-sourcetypes.png](Screenshots/06-splunk-sourcetypes.png) | SPL statistics by sourcetype |
 
 An optional supporting packet capture is `nmap_scan_detection.pcapng` if retained and reviewed for sensitive content.
 
